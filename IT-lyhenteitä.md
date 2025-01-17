@@ -9,7 +9,7 @@
 # SSH
 ### Secure SHell
 
-# ROOT (LINUX)
+# ROOT (Linux)
 ### On kommento jolla pääset käsiksi kaikkeen mahdolliseen asiaan pääkäyttäjänä.
 
 
