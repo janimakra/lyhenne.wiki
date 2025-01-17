@@ -4,7 +4,7 @@
 # DHCP
 ### Dynamic Host Configuration Protocol
 
-# ssh
+# SSH
 ### Secure SHell
 
 
