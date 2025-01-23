@@ -9,6 +9,9 @@
 # SSH
 ### Secure SHell
 
+# DNS
+### Domain Name System
+
 # ROOT (Linux)
 ### On kommento jolla pääset käsiksi kaikkeen mahdolliseen asiaan pääkäyttäjänä.
 
