@@ -1,22 +1,10 @@
 > ⚠️ **TYÖNALLA** 
 
-# PHP
-### Personal Home Page
+|Koko nimi / Tarkoitus| Lyhenne komento |
+|---|---|
+|Change Directory|cd|
+|Löytää tiedostoja paremmin directorysta|/etc|
 
-# DHCP
-### Dynamic Host Configuration Protocol
-
-# SSH
-### Secure SHell
-
-# DNS
-### Domain Name System
-
-# ADUC
-### Active Directory Users and Computers
-
-# ROOT (Linux)
-### On kommento jolla pääset käsiksi kaikkeen mahdolliseen asiaan pääkäyttäjänä.
 
 
 
